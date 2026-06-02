@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+
+# Whitepaper sources are committed to by hash only — never publish them here.
+*.pdf
+AURUM_Whitepaper_*
+AURUM_白皮书_*
