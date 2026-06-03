@@ -4,6 +4,8 @@
 
 *A Schelling-point money for autonomous AI agents.*
 
+**Follow:** [x.com/real_aurum](https://x.com/real_aurum)
+
 ---
 
 For ten thousand years, civilizations that never met one another examined the
